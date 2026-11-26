@@ -25,102 +25,44 @@ That's it. The site works fully offline.
 
 ---
 
-## 2. Put the project on GitHub
+## 2. Your project on GitHub
 
-You only need to do this once. After that, step 2c is all you need.
+This folder is already connected to your GitHub repository:
+**https://github.com/laura-mqt/personal-portfolio**
 
-### 2a. Create an empty repository on GitHub
+### Sending changes to GitHub (every time you edit)
 
-1. Go to [github.com](https://github.com) and sign in.
-2. Click the **+** in the top-right corner, then **New repository**.
-3. Give it a name, for example `personal-website`.
-4. Choose **Public** or **Private** (both work with Netlify).
-5. **Do not** tick "Add a README", ".gitignore" or "license". The repository must start empty.
-6. Click **Create repository**. Leave the page open: you'll need the URL it shows, which looks like
-   `https://github.com/YOUR-USERNAME/personal-website.git`.
+Use the **GitHub Desktop** app:
 
-### 2b. Send your files to GitHub (first time)
+1. Open GitHub Desktop. At the top-left, **Current Repository** should say `personal-portfolio`.
+2. Your edited files are listed on the left under **Changes**.
+3. In the **Summary** box at the bottom-left, write a few words about what you changed, for example `Update my bio`.
+4. Click **Commit to main**. This saves a snapshot on your computer.
+5. Click **Push origin** at the top. This uploads it to GitHub.
 
-Open the **Terminal** app (press ⌘ + Space, type *Terminal*, press Enter) and run these commands one at a time.
-
-Go into the website folder:
-
-```bash
-cd ~/personal-website
-```
-
-Turn the folder into a git project and save a first snapshot:
-
-```bash
-git init -b main
-```
-
-```bash
-git add .
-```
-
-```bash
-git commit -m "First version of my website"
-```
-
-Connect it to your GitHub repository (replace the URL with **yours** from step 2a):
-
-```bash
-git remote add origin https://github.com/YOUR-USERNAME/personal-website.git
-```
-
-Upload:
-
-```bash
-git push -u origin main
-```
-
-If GitHub asks you to sign in, follow the prompt. Terminal does **not** accept your normal GitHub password: either use a [personal access token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens) as the password, or install [GitHub Desktop](https://desktop.github.com/) / the [GitHub CLI](https://cli.github.com/) (`gh auth login`), which handle sign-in for you.
-
-Refresh your repository page on GitHub: your files should be there.
-
-### 2c. Every time you make changes later
-
-```bash
-cd ~/personal-website
-```
-
-```bash
-git add .
-```
-
-```bash
-git commit -m "Describe what you changed"
-```
-
-```bash
-git push
-```
+When the top bar says **Fetch origin** and the left side says **0 changed files**, everything is uploaded.
 
 ---
 
-## 3. Put the site online with Netlify
+## 3. Your live website (GitHub Pages)
 
-Netlify is free for personal sites. Once connected, **every `git push` updates your live site automatically.**
+The site is hosted for free by **GitHub Pages**, straight from your repository. No other account is needed.
 
-1. Go to [app.netlify.com](https://app.netlify.com) and sign up / log in. Choosing **"Sign up with GitHub"** makes the next steps easiest.
-2. Click **Add new project** → **Import an existing project**.
-3. Choose **GitHub**. If asked, allow Netlify to access your GitHub account. You can limit it to just the `personal-website` repository.
-4. Pick your `personal-website` repository from the list.
-5. On the settings screen:
-   - **Branch to deploy:** `main`
-   - **Base directory:** leave **empty**
-   - **Build command:** leave **empty**
-   - **Publish directory:** leave **empty** (or type `.`). This means "the root of the project", where `index.html` is.
-6. Click **Deploy**. After a few seconds you'll get an address like `https://random-name-123.netlify.app`.
+### Turn it on (one time only)
 
-**Optional:**
-- Rename the address under **Project configuration → Change project name** (for example `your-name.netlify.app`).
-- Use your own domain under **Domain management**.
+1. Open **https://github.com/laura-mqt/personal-portfolio** in your browser.
+2. Click **Settings** (top of the repository page), then **Pages** in the left menu.
+3. Under **Build and deployment** → **Source**, choose **Deploy from a branch**.
+4. Under **Branch**, choose **`main`** and folder **`/ (root)`**, then click **Save**.
+5. Wait 1–2 minutes and refresh the page. A box appears at the top saying **"Your site is live at https://laura-mqt.github.io/personal-portfolio/"**.
 
-### Update the sharing links once you have your address
+### After that
 
-Social sites (LinkedIn, Slack, iMessage…) need a **full** web address for the preview image. In `index.html`, near the top, replace every `https://your-site.netlify.app` with your real Netlify address (there are 4), then push again (step 2c).
+Every time you click **Push origin** in GitHub Desktop, GitHub updates the live site automatically within a minute or two. To watch it happen, open the **Actions** tab on your repository page.
+
+> The repository must stay **Public** for GitHub Pages to be free.
+
+> **Moving to Netlify later?** The site works there as-is: import the repository, leave the build command and publish directory empty. Then replace `https://laura-mqt.github.io/personal-portfolio/` with your new address in the 4 places near the top of `index.html`.
 
 ---
 
