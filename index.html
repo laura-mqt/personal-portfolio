@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ===================================================================
+       EDIT ME: SEO + social sharing
+       Replace "Your Name" and the description everywhere in this block.
+       After deploying, replace https://your-site.netlify.app with your
+       real Netlify address (social sites need a full URL for the image).
+       =================================================================== -->
+  <title>Your Name · Designer &amp; Developer</title>
+  <meta name="description" content="Your Name is a designer and developer who builds thoughtful, accessible things for the web. Projects, experience and contact details.">
+  <meta name="author" content="Your Name">
+  <link rel="canonical" href="https://your-site.netlify.app/">
+
+  <!-- Open Graph (Facebook, LinkedIn, Slack, iMessage…) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Your Name · Designer &amp; Developer">
+  <meta property="og:description" content="Thoughtful, accessible things for the web. Projects, experience and contact details.">
+  <meta property="og:url" content="https://your-site.netlify.app/">
+  <meta property="og:image" content="https://your-site.netlify.app/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Your Name, personal website">
+  <meta property="og:site_name" content="Your Name">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Your Name · Designer &amp; Developer">
+  <meta name="twitter:description" content="Thoughtful, accessible things for the web.">
+  <meta name="twitter:image" content="https://your-site.netlify.app/images/og-image.png">
+
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f6f3ee" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141311" media="(prefers-color-scheme: dark)">
+
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Marks the page as "JavaScript is on" so animations only hide content when they can reveal it. -->
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <!-- EDIT ME: your initials or short name -->
+      <a class="logo" href="#top" aria-label="Your Name, back to top">YN</a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="visually-hidden">Menu</span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- =========================== HERO =========================== -->
+    <section id="top" class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">Hello, I'm</p>
+          <!-- EDIT ME: your name -->
+          <h1 id="hero-title">Your Name</h1>
+          <!-- EDIT ME: your one-line tagline -->
+          <p class="tagline">Designer &amp; developer making calm, useful things for the web.</p>
+          <div class="hero-actions">
+            <a class="button" href="#projects">See my work</a>
+            <a class="button button-ghost" href="#contact">Get in touch</a>
+          </div>
+        </div>
+
+        <!-- 🖼 SWAP IMAGE: put your photo in /images as profile.jpg,
+             then change src="images/profile.svg" to src="images/profile.jpg".
+             Square photos work best (at least 800×800). Update the alt text. -->
+        <figure class="hero-photo">
+          <img src="images/profile.svg" alt="Portrait of Your Name" width="480" height="480">
+        </figure>
+      </div>
+    </section>
+
+    <!-- =========================== ABOUT =========================== -->
+    <section id="about" class="section" aria-labelledby="about-title">
+      <div class="container">
+        <h2 id="about-title" class="section-title reveal"><span class="section-num" aria-hidden="true">01</span> About</h2>
+        <div class="about-grid">
+          <!-- EDIT ME: your 2–3 sentence bio -->
+          <div class="about-bio reveal">
+            <p class="lead">I'm a placeholder bio. Replace this with two or three sentences about who you are, what you care about, and the kind of work you love doing.</p>
+            <p>Add a second, shorter paragraph here if you like, for example where you're based, what you're learning right now, or what you're looking for next.</p>
+          </div>
+
+          <!-- EDIT ME: your skills. Add or remove <li> lines freely. -->
+          <div class="about-skills reveal">
+            <h3>What I do</h3>
+            <ul class="tag-list">
+              <li>UX &amp; UI design</li>
+              <li>HTML &amp; CSS</li>
+              <li>JavaScript</li>
+              <li>Accessibility</li>
+              <li>Prototyping</li>
+              <li>Game design</li>
+              <li>Illustration</li>
+              <li>Skill eight</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================== PROJECTS ========================== -->
+    <section id="projects" class="section section-alt" aria-labelledby="projects-title">
+      <div class="container">
+        <h2 id="projects-title" class="section-title reveal"><span class="section-num" aria-hidden="true">02</span> Projects</h2>
+
+        <!-- EDIT ME: one <li class="card"> per project. Copy a whole block to add more.
+             🖼 SWAP IMAGE: put a screenshot in /images (e.g. project-1.jpg, 16:10 ratio,
+             about 1200×750) and change the src and alt text. -->
+        <ul class="card-grid">
+          <li class="card reveal">
+            <img class="card-img" src="images/project-1.svg" alt="Screenshot of Project One" width="800" height="500" loading="lazy">
+            <div class="card-body">
+              <h3 class="card-title"><a href="https://example.com" target="_blank" rel="noopener">Project One</a></h3>
+              <p>One-line description of what this project is and why it matters.</p>
+              <ul class="card-tags" aria-label="Built with">
+                <li>Unity</li><li>C#</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="card reveal">
+            <img class="card-img" src="images/project-2.svg" alt="Screenshot of Project Two" width="800" height="500" loading="lazy">
+            <div class="card-body">
+              <h3 class="card-title"><a href="https://example.com" target="_blank" rel="noopener">Project Two</a></h3>
+              <p>One-line description of what this project is and why it matters.</p>
+              <ul class="card-tags" aria-label="Built with">
+                <li>Figma</li><li>Research</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="card reveal">
+            <img class="card-img" src="images/project-3.svg" alt="Screenshot of Project Three" width="800" height="500" loading="lazy">
+            <div class="card-body">
+              <h3 class="card-title"><a href="https://example.com" target="_blank" rel="noopener">Project Three</a></h3>
+              <p>One-line description of what this project is and why it matters.</p>
+              <ul class="card-tags" aria-label="Built with">
+                <li>HTML</li><li>CSS</li><li>JavaScript</li>
+              </ul>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========================= EXPERIENCE ========================= -->
+    <section id="experience" class="section" aria-labelledby="experience-title">
+      <div class="container">
+        <h2 id="experience-title" class="section-title reveal"><span class="section-num" aria-hidden="true">03</span> Experience &amp; education</h2>
+
+        <!-- EDIT ME: one <li> per job, school or highlight, newest first. -->
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <p class="timeline-date">2024 – Present</p>
+            <div>
+              <h3>Job title · Company</h3>
+              <p>A sentence about what you did there and what you're proud of.</p>
+            </div>
+          </li>
+          <li class="timeline-item reveal">
+            <p class="timeline-date">2022 – 2024</p>
+            <div>
+              <h3>Job title · Company</h3>
+              <p>A sentence about what you did there and what you're proud of.</p>
+            </div>
+          </li>
+          <li class="timeline-item reveal">
+            <p class="timeline-date">2018 – 2022</p>
+            <div>
+              <h3>Degree · School or university</h3>
+              <p>Specialisation, honours, or a project you did there.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- =========================== CONTACT =========================== -->
+    <section id="contact" class="section section-alt" aria-labelledby="contact-title">
+      <div class="container contact">
+        <h2 id="contact-title" class="section-title reveal"><span class="section-num" aria-hidden="true">04</span> Contact</h2>
+        <p class="lead reveal">Have a project in mind, or just want to say hello? My inbox is open.</p>
+
+        <!-- EDIT ME: your email (change it in BOTH places on the next line) -->
+        <a class="contact-email reveal" href="mailto:hello@example.com">hello@example.com</a>
+
+        <!-- EDIT ME: your profile links. Delete any line you don't need. -->
+        <ul class="social-list reveal">
+          <li><a href="https://www.linkedin.com/in/your-handle" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://github.com/your-handle" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://your-portfolio.example" target="_blank" rel="noopener">Portfolio</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <!-- EDIT ME: your name -->
+      <p>© <span id="year">2026</span> Your Name</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

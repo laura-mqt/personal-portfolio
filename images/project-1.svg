@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <!-- PLACEHOLDER: replace with a screenshot of your project (see README) -->
+  <rect width="800" height="500" fill="#e8c4b0"/>
+  <rect x="80" y="70" width="640" height="360" rx="14" fill="#ffffff" fill-opacity="0.35"/>
+  <rect x="80" y="70" width="640" height="38" rx="14" fill="#ffffff" fill-opacity="0.45"/>
+  <circle cx="108" cy="89" r="6" fill="#7a3418"/><circle cx="128" cy="89" r="6" fill="#7a3418"/><circle cx="148" cy="89" r="6" fill="#7a3418"/>
+  <text x="400" y="285" text-anchor="middle" font-family="system-ui, sans-serif" font-size="34" font-weight="600" fill="#7a3418">Project 1 screenshot</text>
+</svg>
